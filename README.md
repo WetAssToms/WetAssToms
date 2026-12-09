@@ -2,7 +2,7 @@
 
 Yo, I'm **wetAssToms**. I build software, automate bullshit, and occasionally spend 14 hours writing a program to avoid doing something that takes 30 seconds.
 
-Paying for overpriced software = skill issue. I got u bruh. 
+Paying for overpriced software = skill issue.
 
 **Python in the streets, Rust in the sheets.**
 
